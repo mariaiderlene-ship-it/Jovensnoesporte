@@ -1,0 +1,192 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background: #0b1220;
+  color:white;
+}
+
+/* NAV */
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  background: rgba(10, 18, 32, 0.7);
+  backdrop-filter: blur(10px);
+  z-index:1000;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+}
+
+nav h1{
+  font-size:22px;
+  color:#00e5ff;
+  letter-spacing:1px;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00e5ff;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+
+  background:
+    radial-gradient(circle at top, #00e5ff33, transparent 60%),
+    radial-gradient(circle at bottom, #ff00ff22, transparent 60%),
+    #0b1220;
+}
+
+.hero-box{
+  max-width:800px;
+  padding:40px;
+  border-radius:20px;
+
+  background: rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  animation: fadeIn 1.2s ease;
+}
+
+.hero h2{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  color:#cfd8dc;
+  margin-bottom:25px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  background: linear-gradient(90deg, #00e5ff, #7c4dff);
+  color:white;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+  box-shadow:0 10px 25px rgba(0,229,255,0.2);
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* SECTION */
+.section{
+  padding:80px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:40px;
+  color:#00e5ff;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background: rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:18px;
+  overflow:hidden;
+  transition:0.4s;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  border-color:#00e5ff;
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card-content h3{
+  color:#00e5ff;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:25px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  color:#aaa;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .hero h2{
+    font-size:32px;
+  }
+
+  nav ul{
+    display:none;
+
+    <p class="mini-text">
+  Pequenas atitudes diárias constroem grandes atletas.
+</p>
+
+<p class="quote">
+  “O esporte não transforma só o corpo, transforma o futuro.”
+</p>
+
+  }
+}
